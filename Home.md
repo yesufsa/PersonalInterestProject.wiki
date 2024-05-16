@@ -2,7 +2,7 @@ Welcome to the PersonalInterestProject wiki!
 <!DOCTYPE html>
 Day | Title
 -- | --
-0 | Creating the Wiki
+0 | Creating the Wiki/Starting Tensorflow with freecodecamp
 1 | 
 2 ~ 5 | 
 2 ~ 5 | 
