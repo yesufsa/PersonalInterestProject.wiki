@@ -3,7 +3,7 @@ Welcome to the PersonalInterestProject wiki!
 Day | Title
 -- | --
 0 | Creating the Wiki/Starting Tensorflow with freecodecamp
-1 | Continuing freecodecamp project
+1 | Beginning freecodecamp project on diabetes prediction
 2 ~ 5 | 
 2 ~ 5 | 
 6 | 
