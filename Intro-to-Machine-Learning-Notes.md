@@ -1,4 +1,5 @@
 [(Source: freecodecamp video)](https://www.youtube.com/watch?v=VtRLrQ3Ev-U)
+
 What is it?
 
 - Algorithms that help a computer learn from data without explicit programming
