@@ -8,15 +8,15 @@ Day | Title
 3 | Continued working on diabetes model
 4 | Continued working on diabetes model
 5 | Finished diabetes model and started and finished wine classification model
+6 |
 7 | 
-8 ~ 12 | 
-8 ~ 12 | 
-8 ~ 12 | 
-13 ~ 16 | 
+8 | 
+9 | 
+10 | 
+11 | 
+12 | 
+13 | 
+14 | 
+15 | 
+16 | 
 17 | 
-17 | 
-18 ~ 19 | 
-18 ~ 19 | 
-20 | 
-20 | 
-21 | 
