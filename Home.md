@@ -16,7 +16,7 @@ Day | Title
 11 | Started capstone project on homicides
 12 | Continued work on capstone project
 13 | Continued work on capstone project
-14 | Continued work on the capstone project and started the [slideshow](https://docs.google.com/presentation/d/1oJjqCe 0o9mcV78Ur50MfFMKT3Mv8s80YG2lr0od46A/edit#slide=id.p)
+14 | Continued work on the capstone project and started the [slideshow](https://docs.google.com/presentation/d/1oJjqCe-0o9mcV78Ur50MfFMKT3Mv8s80YG2lr0od46A/edit#slide=id.p)
 15 | Continued work on the slideshow
 16 | Committed the remaining projects to github and finished up the slideshow
 17 | Practiced the slideshow
